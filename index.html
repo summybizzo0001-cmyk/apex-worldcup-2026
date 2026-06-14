@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Cup 2026 - Apex Livescore</title>
+    <style>
+        :root {
+            --primary: #0b0f19;
+            --card-bg: #131c2e;
+            --accent: #f59e0b;
+            --success: #22c55e;
+            --text-main: #ffffff;
+            --text-sub: #94a3b8;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--primary);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            padding-bottom: 30px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            padding: 25px 15px;
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 8px 0 0 0;
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .container {
+            padding: 15px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 14px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            border: 1px solid #1e293b;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            font-size: 16px;
+            color: var(--accent);
+            border-left: 4px solid var(--accent);
+            padding-left: 10px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        /* LIVESCORE IFRAME CONTAINER */
+        .livescore-wrapper {
+            background-color: #111111;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #1e293b;
+            min-height: 550px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* BUTTONS */
+        .btn-refresh {
+            background-color: var(--success);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 25px;
+            font-weight: bold;
+            width: 100%;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 14px;
+            box-shadow: 0 4px 10px rgba(34, 197, 94, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 11px;
+            color: var(--text-sub);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>FIFA WORLD CUP 2026</h1>
+        <p>🏆 APEX TITAN LIVESCORE 🏆</p>
+    </header>
+
+    <div class="container">
+
+        <!-- CARD YA LIVESCORE WEB WIDGET -->
+        <div class="card">
+            <h2>Matokeo ya Live (LiveScore Web)</h2>
+            <div class="livescore-wrapper">
+                <!-- Hapa tunavuta livescore web directly kwa muundo wa mobile safi kabisa -->
+                <iframe 
+                    src="https://www.livescore.cz/" 
+                    style="width: 100%; height: 550px; border: none;" 
+                    scrolling="yes">
+                </iframe>
+            </div>
+            <p style="font-size: 11px; color: var(--text-sub); margin-top: 8px; text-align: center;">
+                *Data zinajivuta moja kwa moja kutoka LiveScore.
+            </p>
+        </div>
+
+        <!-- WHATSAPP CHANNEL CARD -->
+        <div class="card" style="border: 1px solid var(--success); background: linear-gradient(to right, #131c2e, #062f1d);">
+            <h2 style="color: var(--success); border-left-color: var(--success);">Vibe la Fainali WhatsApp</h2>
+            <p style="font-size: 13px; margin: 0 0 10px 0;">Jiunge na WhatsApp Channel yetu kupata kila update inayopenya, ma-graphics, na uchambuzi wa kinyamwezi.</p>
+            <button class="btn-refresh" onclick="alert('Weka link yako ya WhatsApp hapa baadae!')">JIUNGE NA CHANNEL HAPA</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Powered by Apex Titan Tech &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
